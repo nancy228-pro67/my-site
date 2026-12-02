@@ -1,0 +1,255 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background: #f7f7f7;
+}
+
+/* ШАПКА */
+header {
+    background: #1f3a5f;
+    color: #fff;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header .logo img {
+    height: 60px;
+    border-radius: 8px;
+}
+
+.site-title {
+    font-size: 22px;
+    flex: 1;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* СЛАЙДЕР */
+.slider-container {
+    position: relative;
+    max-width: 1000px;
+    margin: 25px auto;
+    overflow: hidden;
+    background: #000;
+    border-radius: 10px;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.slider img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    flex-shrink: 0;
+    cursor: pointer;
+    display: block;
+}
+
+.prev-button,
+.next-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: none;
+    font-size: 28px;
+    padding: 10px 16px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.prev-button { left: 10px; }
+.next-button { right: 10px; }
+
+.prev-button:hover,
+.next-button:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+/* СЕКЦИИ */
+section {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section h1,
+section h2 {
+    color: #1f3a5f;
+    margin-bottom: 15px;
+}
+
+.text_o_nas p {
+    margin-bottom: 12px;
+}
+
+/* КОЛОНКИ ЭКСКУРСИЙ */
+.column-container {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.column {
+    flex: 1 1 300px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.column img.pic {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+/* ПОЛНОЭКРАННЫЙ ПРОСМОТР */
+#fullscreen-container {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.92);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+#fullscreen-container.hidden {
+    display: none;
+}
+
+#fullscreen-image {
+    max-width: 92%;
+    max-height: 92%;
+    border-radius: 6px;
+}
+
+.close-button {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: #fff;
+    font-size: 40px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+/* ФОРМА */
+.form-zvonok {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.form-zvonok label span {
+    color: #d00;
+}
+
+.form-zvonok input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.form-zvonok img.pic {
+    max-width: 200px;
+    border-radius: 6px;
+}
+
+.bot-send-mail {
+    background: #1f3a5f;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.bot-send-mail:hover {
+    background: #2c5282;
+}
+
+/* КНОПКА ВВЕРХ */
+#scrollToTopButton {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    padding: 12px 18px;
+    background: #1f3a5f;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+}
+
+#scrollToTopButton.show {
+    display: block;
+}
+
+/* ПОДВАЛ */
+footer {
+    background: #1f3a5f;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-icon img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: #fff;
+    padding: 6px;
+}
